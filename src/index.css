@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 220 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 12%;
+
+    --primary: 217 89% 61%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 93%;
+    --secondary-foreground: 220 30% 20%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 142 60% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 217 89% 61%;
+
+    --radius: 0.75rem;
+
+    --gcp-blue: 217 89% 61%;
+    --gcp-red: 5 69% 54%;
+    --gcp-yellow: 43 96% 56%;
+    --gcp-green: 142 60% 45%;
+    --gcp-navy: 220 40% 13%;
+    --gcp-light: 210 30% 96%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Comfortaa', cursive;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Comfortaa', cursive;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(var(--gcp-navy)) 0%, hsl(217 50% 25%) 50%, hsl(var(--gcp-blue)) 100%);
+  }
+
+  .gradient-module {
+    background: linear-gradient(135deg, hsl(var(--gcp-blue) / 0.08) 0%, hsl(var(--gcp-green) / 0.05) 100%);
+  }
+
+  .gradient-conclusion {
+    background: linear-gradient(135deg, hsl(var(--gcp-navy)) 0%, hsl(217 45% 20%) 100%);
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 30px hsl(var(--gcp-blue) / 0.2), 0 10px 40px hsl(var(--gcp-blue) / 0.1);
+  }
+
+  .card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px hsl(var(--gcp-blue) / 0.15);
+  }
+}
